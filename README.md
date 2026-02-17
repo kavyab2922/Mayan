@@ -171,15 +171,4 @@ revenue_tracking and related mapping tables.
 
 ------------------------------------------------------------
 
-Future Improvements
-
-- Frontend UI (React/Angular)
-- Payment gateway integration
-- Email/SMS notifications
-- Admin dashboard
-- Advanced search and filters
-- Role-based authorization
-
-------------------------------------------------------------
-
 Spring Boot Backend Project
